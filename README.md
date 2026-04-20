@@ -25,21 +25,6 @@ Proje kapsamında önceden eğitilmiş (pre-trained) modeller kullanılmamış; 
 3. **Deep MLP (Sadece Dense Katmanlar):** Görüntünün uzamsal yapısının (spatial information) kaybının model başarısını nasıl dramatik şekilde düşürdüğünü ve aşırı öğrenmeye (overfitting) nasıl yol açtığını kanıtlamak için tasarlanmıştır. Yüksek Dropout (%70) oranlarıyla regüle edilmiştir.
 4. **Mini-ResNet:** Derin ağlardaki gradyan kaybolması sorununu çözmek için Residual Bloklar (Skip Connections) içeren gelişmiş mimari.
 
-## 📂 Proje Klasör Yapısı 
-
-```text
-├── data/                   # Veri seti klasörü (train, val, test) - GitHub'a yüklenmez
-├── configs/                
-│   └── config.yaml         # Hiperparametre ve model ayarları
-├── src/                    
-│   ├── data_loader.py      # Veri yükleme ve Data Augmentation
-│   ├── models.py           # Keras ile tasarlanmış 4 farklı sinir ağı mimarisi
-│   ├── utils.py            # Özel LR Finder, Loglama ve Grafik çizim fonksiyonları
-│   └── main_train.ipynb    # Ana eğitim ve değerlendirme dosyası
-├── outputs/                # Deney çıktıları (Grafikler, JSON logları, Model ağırlıkları)
-├── requirements.txt        # Proje bağımlılıkları
-├── .gitignore              # Git izleme dışı tutulan büyük dosyalar
-└── README.md
 
 ## 🛠️ Kurulum ve Kullanım
 1. Depoyu Klonlayın ve Bağımlılıkları Yükleyin:
@@ -63,5 +48,21 @@ Modeller Binary Cross-Entropy kayıp fonksiyonu ile eğitilmiş ve başarıları
 
 Detaylı performans analizleri (Confusion Matrix görselleri ve Test F1-Score çıktıları) projenin outputs/ klasöründe yer almaktadır.
 
-## 📜 Lisans
+## 📂 Proje Klasör Yapısı 
+
+```text
+├── data/                   # Veri seti klasörü (train, val, test) - GitHub'a yüklenmez
+├── configs/                
+│   └── config.yaml         # Hiperparametre ve model ayarları
+├── src/                    
+│   ├── data_loader.py      # Veri yükleme ve Data Augmentation
+│   ├── models.py           # Keras ile tasarlanmış 4 farklı sinir ağı mimarisi
+│   ├── utils.py            # Özel LR Finder, Loglama ve Grafik çizim fonksiyonları
+│   └── main_train.ipynb    # Ana eğitim ve değerlendirme dosyası
+├── outputs/                # Deney çıktıları (Grafikler, JSON logları, Model ağırlıkları)
+├── requirements.txt        # Proje bağımlılıkları
+├── .gitignore              # Git izleme dışı tutulan büyük dosyalar
+└── README.md
+
+📜 Lisans
 Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için LICENSE dosyasına bakabilirsiniz.
