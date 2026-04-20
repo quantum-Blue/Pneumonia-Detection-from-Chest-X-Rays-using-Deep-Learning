@@ -1,0 +1,27 @@
+# Veri Seti (Resimler asla GitHub'a atılmaz!)
+data/
+
+# Eğitilmiş Model Ağırlıkları (Çok ağır dosyalardır)
+*.keras
+*.h5
+
+# Python Ön Bellek Dosyaları (Gereksiz çöp dosyalar)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook Gizli Klasörleri
+.ipynb_checkpoints/
+
+# Sanal Ortam (Virtual Environment) Klasörleri
+venv/
+env/
+.venv/
+image/
+image_env/
+.conda/
+
+# İşletim Sistemi Sistem Dosyaları
+.DS_Store
+Thumbs.db

@@ -1,0 +1,28 @@
+{
+    "timestamp": "2026-04-20 08:21:56",
+    "config_used": {
+        "data": {
+            "image_width": 128,
+            "image_height": 128,
+            "batch_size": 64
+        },
+        "training": {
+            "epochs": 40,
+            "early_stopping_patience": 10,
+            "learning_rate": 0.001
+        },
+        "hyperparameters": {
+            "optimizer": "sgd_momentum",
+            "dropout_rate": 0.6,
+            "l2_regularization": 0.01
+        },
+        "model_type": "mlp"
+    },
+    "test_results": {
+        "loss": 0.6917346119880676,
+        "accuracy": 0.625,
+        "precision": 0.625,
+        "recall": 1.0,
+        "f1_score": 0.7692307692307693
+    }
+}

@@ -1,0 +1,17 @@
+# config.yaml
+data:
+  image_width: 128
+  image_height: 128
+  batch_size: 64         # Batch boyutunu büyüttük, daha hızlı ve gürültülü adımlar atacak
+
+training:
+  epochs: 40             # Eğitimi uzattık çünkü Dropout çok yüksek
+  early_stopping_patience: 10
+  learning_rate: 0.001   # Başlangıç için, ama LR Finder bunu zaten test edecek!
+
+hyperparameters:
+  optimizer: "sgd_momentum"         # "sgd_momentum", "rmsprop" olarak değiştirip deneyeceğiz
+  dropout_rate: 0.6
+  l2_regularization: 0.01
+
+model_type: "mlp"    # "lenet5" veya "dense_mlp" yaparak farklı modelleri eğiteceğiz
